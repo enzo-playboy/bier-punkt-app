@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 20 100% 98.4%;
+    --foreground: 20 26% 11%;
+    --card: 0 0% 100%;
+    --card-foreground: 20 26% 11%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 20 26% 11%;
+    --primary: 25 100% 28%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 20 19% 37%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 20 43% 94%;
+    --muted-foreground: 18 17% 28%;
+    --accent: 20 43% 94%;
+    --accent-foreground: 20 26% 11%;
+    --destructive: 0 72% 41%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 20 18% 47%;
+    --input: 20 18% 47%;
+    --ring: 25 100% 28%;
+    --radius: 0.5rem;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-surface text-on-surface font-sans antialiased;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@layer components {
+  .hero-gradient {
+    background: linear-gradient(rgba(35, 26, 20, 0.6), rgba(35, 26, 20, 0.6));
+  }
+
+  .glass-card {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(8px);
+  }
+
+  .section-container {
+    @apply px-4 md:px-6 lg:px-8 max-w-7xl mx-auto;
+  }
+
+  .btn-primary {
+    @apply bg-primary-container text-on-primary-container px-8 py-4 rounded-lg font-bold text-lg hover:scale-105 transition-transform shadow-button inline-flex items-center justify-center gap-2;
+  }
+
+  .btn-secondary {
+    @apply border border-white/50 text-white px-8 py-4 rounded-lg font-bold hover:bg-white/10 transition-colors inline-flex items-center justify-center gap-2;
+  }
+
+  .btn-add-cart {
+    @apply bg-primary text-white p-2 rounded-lg hover:bg-primary-container transition-colors;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

@@ -1,0 +1,14 @@
+# Obsidian
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node (in case we build npm projects)
+node_modules/
+dist/
+.env*
+!.env.example
